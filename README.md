@@ -1,70 +1,78 @@
 ## Entiendo el problema y construyo el sistema que lo resuelve
 
-Soy Isaac Soledad Martínez, economista financiero y desarrollador en la Ciudad de México. Construyo software completo, del modelo de datos a la pantalla y de la pantalla al documento que sale de ella. En cada proyecto mido antes de decidir, pruebo lo que puede fallar en silencio y no prometo lo que no comprobé.
-
-[isoledadss.github.io](https://isoledadss.github.io/) · [LinkedIn](https://linkedin.com/in/isaacsoledad) · [isoledadmz@gmail.com](mailto:isoledadmz@gmail.com)
+Soy Isaac Soledad Martínez, economista financiero y desarrollador en la Ciudad de México. Respondo por la información de valores de una firma de asesoría financiera y, por mi cuenta, hago aplicaciones. Las capturas y los detalles de cada una están en [mi página](https://isoledadss.github.io/). También me encuentras en [LinkedIn](https://linkedin.com/in/isaacsoledad) y en [isoledadmz@gmail.com](mailto:isoledadmz@gmail.com).
 
 <details>
 <summary>Read in English</summary>
 
 ## I understand the problem and build the system that solves it
 
-I'm Isaac Soledad Martínez, a financial economist and developer in Mexico City. I build complete software, from the data model to the screen and from the screen to the document it produces. In every project I measure before deciding, test what can fail silently and don't promise what I haven't verified.
+I'm Isaac Soledad Martínez, a financial economist and developer in Mexico City. I'm responsible for the securities information of a financial advisory firm and, on my own time, I make apps. Screenshots and details of each one are on [my page](https://isoledadss.github.io/). You can also find me on [LinkedIn](https://linkedin.com/in/isaacsoledad) and at [isoledadmz@gmail.com](mailto:isoledadmz@gmail.com).
 
-### What I do
+### In use
 
-I'm the Information Manager at a Mexican financial advisory firm, where I've worked for ten years. The firm's securities information comes together with me, including transactions, positions, prices and account statements from 30 custodians, and I'm accountable for it being right when it reaches accounting, control, sales and the advisor network.
+The [internal platform](https://isoledadss.github.io/#portal) is what a Mexican financial advisory firm uses to operate, report and analyse. I designed and built all of it with Python, FastAPI, React and PostgreSQL, and it brought the area's process times down by up to 60 %. The code belongs to the firm and is not public.
 
-To do that I designed and built the internal platform, a production system that brings five applications under one session (a financial terminal, business intelligence, trade review, operational tooling and the information layer that feeds the other four). With it I cut the area's operational process times by up to 60 %. The code belongs to the firm and isn't public, but screenshots and the technical spec are on [my site](https://isoledadss.github.io/#portal).
+[IDóneo](https://isoledadss.github.io/#idoneo) turns a photo of an ID card or passport into a scan-quality PDF at true size. The Android app is in closed testing on Google Play, and there is a [web test version](https://isoledadss.github.io/idoneo/web/) that runs entirely in the browser.
 
-### My own products
-
-Outside working hours I build my own products as ISdd Dev.
-
-[IDóneo](https://isoledadss.github.io/#idoneo) captures ID cards and passports from the phone with the quality of a scan. It measures light and geometry in the preview, tells whoever holds the phone what to fix, takes the photo as soon as everything is in order and delivers a letter-size PDF with the document at true size. The Android app is in closed testing on Google Play, and the same engine, compiled to JavaScript, runs in the [web test version](https://isoledadss.github.io/idoneo/web/) without sending anything over the network.
-
-The [CFA study platform](https://isoledadss.github.io/#cfa) prepares for Level I with the hours that actually remain. It estimates how likely each question is to be answered correctly on exam day, sends you first to the topics that pay most per minute of study and emulates the BA II Plus Professional and the HP 12C key by key. It is an independent project, not affiliated with or endorsed by CFA Institute.
+The [CFA study platform](https://isoledadss.github.io/#cfa) prepares Level I with the hours there really are. It works out how many questions are gained per minute of study in each topic and starts where the gain is largest. It is an independent project, not affiliated with or endorsed by CFA Institute.
 
 ### Open source
 
-[Pantalla Dual](https://github.com/ISoledadSS/pantalla-dual) turns an old Android phone into a second screen for another one, over USB and with no computer in between. It is designed for dual-screen emulators and puts controls on the bottom screen that reach the primary phone as a real HID gamepad. It is licensed under Apache 2.0, with signed APKs in [Releases](https://github.com/ISoledadSS/pantalla-dual/releases).
+[Pantalla Dual](https://github.com/ISoledadSS/pantalla-dual) turns an old Android phone into another phone's second screen, or its gamepad, over a cable or Wi-Fi. It also works as a Bluetooth gamepad, one per person. It is written in Java under the Apache 2.0 license, and the signed APKs are in [Releases](https://github.com/ISoledadSS/pantalla-dual/releases).
 
-### What I build with
+### In development
 
-On the backend I work with Python, FastAPI and PostgreSQL, with hand-written SQL and no ORM, and on the frontend with React, Vite and Tailwind. On mobile I use Java, CameraX and TeaVM, and for computer vision, OpenCV and Tesseract. Data goes through pandas, NumPy and scikit-learn, and documents come out of ReportLab, python-docx, python-pptx and openpyxl. In finance I measure performance with Modified Dietz and time-weighted returns, risk with VaR, CVaR and greeks, and build curves and spreads on the VALMER price vector.
+[Cauce](https://isoledadss.github.io/#cauce) is an Android home screen in the form of a list that lets the live wallpaper show. The look of this profile and of my page comes from it.
+
+[Bitácora](https://isoledadss.github.io/#bitacora) is a strength log for two people who train together, and [Huéspedes](https://isoledadss.github.io/#huespedes) is a co-op horror game for phones on the same Wi-Fi.
+
+### What I work with
+
+Python, FastAPI and PostgreSQL on the server, React and Vite on the web, Kotlin and Java on Android, and OpenCV and Tesseract for vision. Data goes through pandas, NumPy and scikit-learn. In finance I measure performance with Modified Dietz and time-weighted returns, risk with VaR, CVaR and greeks, and I build curves and spreads on the VALMER price vector.
 
 ### Education
 
-Bachelor's in Economics and Finance from Universidad del Valle de México, M.Sc. in Data Science and Information in progress at INFOTEC, and CFA Level I candidate. English at professional working proficiency (TOEIC 920).
+I hold a bachelor's in Economics and Finance from Universidad del Valle de México and I'm studying for the M.Sc. in Data Science and Information at INFOTEC. I'm also studying for Level I of the CFA Program. I work in English at a professional level (TOEIC 920).
 
 Do you have a process to improve or an idea to build? [Email me](mailto:isoledadmz@gmail.com) and let's talk.
 
 </details>
 
-### Qué hago
+<p>
+<a href="https://isoledadss.github.io/#portal"><picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="trazos/portal-ancho-noche.svg"><source media="(min-width: 1012px)" srcset="trazos/portal-ancho-dia.svg"><source media="(prefers-color-scheme: dark)" srcset="trazos/portal-angosto-noche.svg"><img align="top" src="trazos/portal-angosto-dia.svg" alt="Portal interno, la operación de una firma financiera"></picture></a>
+<a href="https://isoledadss.github.io/#idoneo"><picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="trazos/idoneo-ancho-noche.svg"><source media="(min-width: 1012px)" srcset="trazos/idoneo-ancho-dia.svg"><source media="(prefers-color-scheme: dark)" srcset="trazos/idoneo-angosto-noche.svg"><img align="top" src="trazos/idoneo-angosto-dia.svg" alt="IDóneo, identificaciones a tamaño real"></picture></a>
+<a href="https://isoledadss.github.io/#cfa"><picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="trazos/cfa-ancho-noche.svg"><source media="(min-width: 1012px)" srcset="trazos/cfa-ancho-dia.svg"><source media="(prefers-color-scheme: dark)" srcset="trazos/cfa-angosto-noche.svg"><img align="top" src="trazos/cfa-angosto-dia.svg" alt="Plataforma CFA, estudiar donde más rinde"></picture></a>
+<a href="https://isoledadss.github.io/#cauce"><picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="trazos/cauce-ancho-noche.svg"><source media="(min-width: 1012px)" srcset="trazos/cauce-ancho-dia.svg"><source media="(prefers-color-scheme: dark)" srcset="trazos/cauce-angosto-noche.svg"><img align="top" src="trazos/cauce-angosto-dia.svg" alt="Cauce, un inicio para Android"></picture></a>
+<a href="https://isoledadss.github.io/#pantalla-dual"><picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="trazos/pantalla-dual-ancho-noche.svg"><source media="(min-width: 1012px)" srcset="trazos/pantalla-dual-ancho-dia.svg"><source media="(prefers-color-scheme: dark)" srcset="trazos/pantalla-dual-angosto-noche.svg"><img align="top" src="trazos/pantalla-dual-angosto-dia.svg" alt="Pantalla Dual, un teléfono viejo como segunda pantalla"></picture></a>
+<a href="https://isoledadss.github.io/#bitacora"><picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="trazos/bitacora-ancho-noche.svg"><source media="(min-width: 1012px)" srcset="trazos/bitacora-ancho-dia.svg"><source media="(prefers-color-scheme: dark)" srcset="trazos/bitacora-angosto-noche.svg"><img align="top" src="trazos/bitacora-angosto-dia.svg" alt="Bitácora, fuerza, registrada entre dos"></picture></a>
+<a href="https://isoledadss.github.io/#huespedes"><picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="trazos/huespedes-ancho-noche.svg"><source media="(min-width: 1012px)" srcset="trazos/huespedes-ancho-dia.svg"><source media="(prefers-color-scheme: dark)" srcset="trazos/huespedes-angosto-noche.svg"><img align="top" src="trazos/huespedes-angosto-dia.svg" alt="Huéspedes, terror cooperativo por WiFi"></picture></a>
+</p>
 
-Soy Responsable de Información en una firma mexicana de asesoría financiera, donde llevo diez años. Concentro la información de valores de la firma, con movimientos, posiciones, precios y estados de cuenta de 30 custodios, y respondo por que llegue correcta a contabilidad, control, promoción y la red de asesores.
+### En uso
 
-Para eso diseñé y construí el portal interno, una plataforma en producción que reúne cinco aplicaciones bajo una sola sesión (terminal financiera, inteligencia de negocio, revisión de operaciones, herramientas operativas y la capa de información que alimenta a las otras cuatro). Con ella reduje hasta 60 % los tiempos de los procesos operativos del área. El código es de la firma y no es público, pero las capturas y la ficha técnica están en [mi sitio](https://isoledadss.github.io/#portal).
+El [portal interno](https://isoledadss.github.io/#portal) es la plataforma con la que opera, reporta y analiza una firma mexicana de asesoría financiera. La diseñé y la construí completa con Python, FastAPI, React y PostgreSQL, y con ella los tiempos de los procesos operativos del área bajaron hasta 60 %. El código es de la firma y no es público.
 
-### Desarrollos propios
+[IDóneo](https://isoledadss.github.io/#idoneo) convierte la foto de una credencial o un pasaporte en un PDF con calidad de escaneo y a tamaño real. La aplicación de Android está en prueba cerrada en Google Play, y hay una [versión web de prueba](https://isoledadss.github.io/idoneo/web/) que corre completa en el navegador.
 
-Fuera del horario de trabajo desarrollo productos propios como ISdd Dev.
-
-[IDóneo](https://isoledadss.github.io/#idoneo) captura credenciales y pasaportes desde el teléfono con la calidad de un escaneo. Mide la luz y la geometría en la vista previa, le dice a quien sostiene el teléfono qué corregir, toma la foto en cuanto todo está en orden y entrega un PDF tamaño carta con la identificación a tamaño real. La aplicación de Android está en prueba cerrada en Google Play, y el mismo motor, compilado a JavaScript, corre en la [versión web de prueba](https://isoledadss.github.io/idoneo/web/) sin enviar nada por la red.
-
-La [plataforma de estudio CFA](https://isoledadss.github.io/#cfa) prepara el Nivel I con las horas que de verdad quedan. Estima la probabilidad de acertar cada pregunta el día del examen, manda primero a los temas que más rinden por minuto de estudio y emula tecla por tecla la BA II Plus Professional y la HP 12C. Es un proyecto independiente, sin afiliación con CFA Institute ni respaldo de su parte.
+La [plataforma de estudio CFA](https://isoledadss.github.io/#cfa) prepara el Nivel I con las horas que de verdad hay. Calcula cuántas preguntas se ganan por minuto de estudio en cada tema y empieza por donde más se gana. Es un proyecto independiente, sin afiliación con CFA Institute ni respaldo de su parte.
 
 ### Código abierto
 
-[Pantalla Dual](https://github.com/ISoledadSS/pantalla-dual) convierte un teléfono Android viejo en la segunda pantalla de otro, por cable USB y sin computadora de por medio. Está pensada para emuladores de doble pantalla y pone en la pantalla de abajo controles que llegan al teléfono principal como un mando HID real. Tiene licencia Apache 2.0 y los APK firmados están en [Releases](https://github.com/ISoledadSS/pantalla-dual/releases).
+[Pantalla Dual](https://github.com/ISoledadSS/pantalla-dual) convierte un teléfono Android viejo en la segunda pantalla de otro, o en su mando, por cable o por WiFi. También sirve de mando Bluetooth, uno por persona. Está escrita en Java, tiene licencia Apache 2.0 y los APK firmados están en [Releases](https://github.com/ISoledadSS/pantalla-dual/releases).
 
-### Con qué construyo
+### En desarrollo
 
-En el backend trabajo con Python, FastAPI y PostgreSQL, con SQL escrito a mano y sin ORM, y en el frontend con React, Vite y Tailwind. En móvil uso Java, CameraX y TeaVM, y en visión por computadora, OpenCV y Tesseract. Los datos pasan por pandas, NumPy y scikit-learn, y los documentos salen de ReportLab, python-docx, python-pptx y openpyxl. En finanzas mido desempeño con Modified Dietz y rendimiento ponderado por tiempo, riesgo con VaR, CVaR y griegas, y armo curvas y sobretasas sobre el vector de precios de VALMER.
+[Cauce](https://isoledadss.github.io/#cauce) es un inicio para Android en forma de lista que deja ver el fondo animado. De ahí sale la imagen de este perfil y de mi página.
+
+[Bitácora](https://isoledadss.github.io/#bitacora) es una libreta de fuerza para dos personas que entrenan juntas, y [Huéspedes](https://isoledadss.github.io/#huespedes) es un juego de terror cooperativo para teléfonos en la misma WiFi.
+
+### Con qué trabajo
+
+Python, FastAPI y PostgreSQL en el servidor, React y Vite en la web, Kotlin y Java en Android, y OpenCV y Tesseract para visión. Los datos pasan por pandas, NumPy y scikit-learn. En finanzas mido desempeño con Modified Dietz y rendimiento ponderado por tiempo, riesgo con VaR, CVaR y griegas, y armo curvas y sobretasas sobre el vector de precios de VALMER.
 
 ### Formación
 
-Soy licenciado en Economía y Finanzas por la Universidad del Valle de México y estudio la Maestría en Ciencia de Datos e Información en INFOTEC. Soy candidato al Nivel I del programa CFA y hablo inglés a nivel profesional (TOEIC 920).
+Soy licenciado en Economía y Finanzas por la Universidad del Valle de México y estudio la Maestría en Ciencia de Datos e Información en INFOTEC. También estudio para el Nivel I del programa CFA. Trabajo en inglés a nivel profesional (TOEIC 920).
 
 ¿Tienes un proceso que mejorar o una idea que construir? [Escríbeme](mailto:isoledadmz@gmail.com) y lo platicamos.
